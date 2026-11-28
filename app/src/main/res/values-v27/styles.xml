@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.GheziJoon" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">@font/vazirmatn_regular</item>
+        <item name="android:colorAccent">#B68B58</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FBF7F0</item>
+        <item name="android:navigationBarColor">#FBF7F0</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
